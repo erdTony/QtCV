@@ -11,12 +11,12 @@ CONFIG += c++17
 
 SOURCES += \
     QtCVutils.cpp \
-    SCRect.cpp
+    Rect.cpp
 
 HEADERS += \
     QtCVutils_global.h \
     QtCVutils.h \
-    SCRect.h
+    Rect.h
 
 # Default rules for deployment.
 unix {

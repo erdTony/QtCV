@@ -10,11 +10,21 @@ CONFIG += c++17
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
-    QtCVobjdetect.cpp
+    QtCVobjdetect.cpp \
+    cvODCatalog.cpp \
+    cvODCatalogEntry.cpp \
+    cvODClass.cpp \
+    cvODType.cpp \
+    cvObjDetect.cpp
 
 HEADERS += \
     QtCVobjdetect_global.h \
-    QtCVobjdetect.h
+    QtCVobjdetect.h \
+    cvODCatalog.h \
+    cvODCatalogEntry.h \
+    cvODClass.h \
+    cvODType.h \
+    cvObjDetect.h
 
 # Default rules for deployment.
 unix {
