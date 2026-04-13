@@ -1,10 +1,9 @@
-/*! \file cvqPoint.h cv::Point from QPoint
+/*! \file qcvPoint.h cv::Point from QPoint
  */
 
 #include "qcvPoint.h"
 
-
-/*! \class cvqPoint
+/*! \class qcvPoint
  *  \brief  cv::Point from QPoint
  */
 

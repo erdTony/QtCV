@@ -1,3 +1,3 @@
 #include "cvODType.h"
 
-cvODType::cvODType() {}
+DEFINE_ENUMERATION(cvODType, CVODTYPE_ENUM);

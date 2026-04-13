@@ -1,3 +1,3 @@
 #include "cvODClass.h"
 
-cvODClass::cvODClass() {}
+DEFINE_ENUMERATION(cvODClass, CVODCLASS_ENUM);

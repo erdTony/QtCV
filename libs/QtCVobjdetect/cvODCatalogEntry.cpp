@@ -1,36 +1,14 @@
 #include "cvODCatalogEntry.h"
 
-#include <utility>
+DEFINE_DATAPROPS(cvODCatalogEntry, cvODCatalogEntryData)
 
-class cvODCatalogEntryData : public QSharedData
+
+cvODType cvODCatalogEntry::odType() const
 {
-public:
-};
-
-cvODCatalogEntry::cvODCatalogEntry()
-    : data(new cvODCatalogEntryData)
-{}
-
-cvODCatalogEntry::cvODCatalogEntry(const cvODCatalogEntry &rhs)
-    : data{rhs.data}
-{}
-
-cvODCatalogEntry::cvODCatalogEntry(cvODCatalogEntry &&rhs)
-    : data{std::move(rhs.data)}
-{}
-
-cvODCatalogEntry &cvODCatalogEntry::operator=(const cvODCatalogEntry &rhs)
-{
-    if (this != &rhs)
-        data = rhs.data;
-    return *this;
+    return cvODType(Type());
 }
 
-cvODCatalogEntry &cvODCatalogEntry::operator=(cvODCatalogEntry &&rhs)
+cvODClass cvODCatalogEntry::ofClass() const
 {
-    if (this != &rhs)
-        data = std::move(rhs.data);
-    return *this;
+    return cvODClass(Class());
 }
-
-cvODCatalogEntry::~cvODCatalogEntry() {}

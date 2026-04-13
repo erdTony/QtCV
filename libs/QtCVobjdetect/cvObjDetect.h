@@ -5,8 +5,15 @@
 class cvObjDetect : public QObject
 {
     Q_OBJECT
-public:
+public: // types
+
+public: // ctors
     explicit cvObjDetect(QObject *parent = nullptr);
 
-signals:
+public: // const
+
+public: // non-const
+
+    // ------------------------ properties ------------------------
+private:
 };
